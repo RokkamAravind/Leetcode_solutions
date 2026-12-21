@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0162-find-peak-element](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0162-find-peak-element) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0344-reverse-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
