@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0877-stone-game) |
 | [1046-last-stone-weight](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/1046-last-stone-weight) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0162-find-peak-element) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0704-binary-search](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0704-binary-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
