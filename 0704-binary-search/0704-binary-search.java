@@ -1,27 +1,19 @@
 class Solution {
     public int search(int[] nums, int target) {
-
-        int left=0;
-        int right=nums.length-1;
-
-        while(left<=right)
-        {
-            int mid=left+(right-left)/2;
-
-            if(nums[mid]==target)
-            {
-                return mid;
-            }
-            else if(nums[mid]<=target)
-            {
-                left=mid+1;
-            }
-            else
-            {
-                right=mid-1;
-            }
-        }
-        return -1;
+        return bs(nums,target,0,nums.length-1);
         
+    }
+    int bs(int a[],int tar,int st,int ed){
+        if(st>ed)
+            return -1;
+    int mid=st+(ed-st)/2;
+        if(a[mid]==tar)
+              return mid;
+        if(a[mid]>tar)
+             return bs(a,tar,st,mid-1);
+        else
+            return bs(a,tar,mid+1,ed) ; 
+ 
+
     }
 }
