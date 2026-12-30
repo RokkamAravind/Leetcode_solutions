@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0242-valid-anagram](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0412-fizz-buzz) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0509-fibonacci-number](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0877-stone-game) |
 ## Recursion
@@ -177,4 +179,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0319-bulb-switcher) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
