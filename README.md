@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0090-subsets-ii) |
 | [0162-find-peak-element](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0162-find-peak-element) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0561-array-partition](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0561-array-partition) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0090-subsets-ii) |
 | [0231-power-of-two](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0090-subsets-ii](https://github.com/aravind2-ux/Leetcode_solutions/tree/master/0090-subsets-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
